@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoRecycle - Recyclage et Pièces Auto</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">AutoRecycle</div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Accueil</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#parts">Pièces Détachées</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Expert en Recyclage Automobile</h1>
+            <p>Transformez votre vieille voiture en opportunité. Recyclage écologique et vente de pièces de qualité.</p>
+            <div class="buttons">
+                <a href="#contact" class="btn btn-primary">Estimer mon véhicule</a>
+                <a href="#parts" class="btn btn-secondary">Trouver une pièce</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="section">
+        <div class="container">
+            <h2 class="section-title">Nos Services</h2>
+            <div class="cards">
+                <div class="card">
+                    <div class="icon">🚗</div>
+                    <h3>Rachat d'Épaves</h3>
+                    <p>Nous reprenons votre véhicule hors d'usage au meilleur prix et nous occupons des démarches administratives.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">♻️</div>
+                    <h3>Recyclage Écologique</h3>
+                    <p>Dépollution et recyclage des matériaux dans le strict respect des normes environnementales.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🔧</div>
+                    <h3>Pièces d'Occasion</h3>
+                    <p>Un large stock de pièces détachées testées et garanties pour toutes marques.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="parts" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Rechercher une Pièce</h2>
+            <p style="text-align: center; margin-bottom: 2rem;">Moteur, carrosserie, optiques... Trouvez ce qu'il vous faut à prix réduit.</p>
+            <form class="parts-search-form" id="partsForm">
+                <input type="text" placeholder="Marque (ex: Renault)" required>
+                <input type="text" placeholder="Modèle (ex: Clio)" required>
+                <input type="text" placeholder="Pièce recherchée (ex: Phare gauche)" required>
+                <button type="submit" class="btn btn-primary">Rechercher</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Contactez-nous</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>AutoRecycle</h3>
+                    <p>📍 123 Route de la Casse, 75000 Paris</p>
+                    <p>📞 01 23 45 67 89</p>
+                    <p>📧 contact@autorecycle.fr</p>
+                    <p>🕒 Lun-Sam: 9h - 18h</p>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Votre Nom" required>
+                    <input type="email" placeholder="Votre Email" required>
+                    <textarea placeholder="Votre Message" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Envoyer</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 AutoRecycle. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
